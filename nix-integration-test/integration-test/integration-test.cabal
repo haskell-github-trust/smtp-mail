@@ -21,7 +21,7 @@ executable integration-test
                , hspec
                , hspec-expectations
 
-  ghc-options: -fwarn-tabs
+  ghc-options: -fwarn-tabs -threaded
 
   hs-source-dirs: .
 
