@@ -5,10 +5,12 @@
     extra-substituters = [
       "https://cache.iog.io"
       "https://cache.zw3rk.com"
+      "https://haskell-github-trust.cachix.org"
     ];
     extra-trusted-public-keys = [
       "hydra.iohk.io:f/Ea+s+dFdN+3Y/G+FDgSq+a5NEWhJGzdjvKNGv0/EQ="
       "loony-tools:pr9m4BkM/5/eSTZlkQyRt57Jz7OMBxNSUiMC4FkcNfk="
+      "haskell-github-trust.cachix.org-1:vndRPaZXSfAhlBE10HrOEh+8H1IXc633f4iUQ61XO4s="
     ];
   };
 
