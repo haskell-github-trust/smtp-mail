@@ -29,7 +29,7 @@
       };
       project = pkgs.haskell-nix.cabalProject' {
         src = ./.;
-        compiler-nix-name = "ghc98";
+        compiler-nix-name = "ghc914";
       };
       certs =
         import "${nixpkgs}/nixos/tests/common/acme/server/snakeoil-certs.nix";
